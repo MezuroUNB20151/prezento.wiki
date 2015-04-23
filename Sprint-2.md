@@ -17,7 +17,6 @@ issue#5 US08 - Collect metrics relative to Python programming language
 ### Done
 
 issue#4 US04 - Study the code and the architecture to check if there is a metric counter  
-issue#7 US07 - Understand the way Mezuro adapts the metric collectors  
 
 ### Retrospective
 

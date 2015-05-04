@@ -1,5 +1,8 @@
 # Sprint 2 organization
 
+*Duration*
+09/04/2015	30/04/2015
+
 ### Backlog
   
 issue#4 US04 - Study the code and the architecture to check if there is a metric counter  

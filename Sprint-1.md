@@ -3,6 +3,9 @@ Mezuro-UnB Team
 
 # Sprint 1 organization
 
+*Duration*
+23/03/2015 - 09/04/2015
+
 ### Backlog
 
 issue#2 US02 - Understand the way of agragation  

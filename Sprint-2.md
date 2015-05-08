@@ -4,11 +4,11 @@
 09/04/2015	30/04/2015
 
 ### Backlog
-  
-issue#4 US04 - Study the code and the architecture to check if there is a metric counter  
-issue#5 US05 - See statics about metrics  
-issue#7 US07 - Understand the way Mezuro adapts the metric collectors  
-issue#5 US08 - Collect metrics relative to Python programming language  
+
+- [x] [#4](/MezuroUNB20151/presento/issues/4) US04 - Study the code and the architecture to check if there is a metric counter  
+- [ ] [#5](/MezuroUNB20151/presento/issues/5) US05 - See statics about metrics  
+- [ ] [#7](/MezuroUNB20151/presento/issues/7) US07 - Understand the way Mezuro adapts the metric collectors  
+- [ ] [#8](/MezuroUNB20151/presento/issues/8) US08 - Collect metrics relative to Python programming language  
 
 ### Super pairing
 

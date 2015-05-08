@@ -5,7 +5,7 @@
 
 ### Backlog
   
-* #5 US05 - See statics about metrics
+* [#5](/MezuroUNB20151/prezento/issues/5) US05 - See statics about metrics
 
 |Pairing|       |Test  |
 |:----:|:------:|:------:|

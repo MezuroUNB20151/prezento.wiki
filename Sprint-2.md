@@ -17,10 +17,6 @@
 |Maria |Maxwell |Eduardo |Issue#4 | Issue#5 |  
 |Lucas |Alvaro  |Parley  |Issue#7 | Issue#8 | 
 
-### Done
-
-issue#4 US04 - Study the code and the architecture to check if there is a metric counter  
-
 ### Retrospective
 
 **Good    Improve**
